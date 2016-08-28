@@ -1,6 +1,8 @@
 # Modified DualShock/FireShock HID Report Descriptor
 
 ## Report descriptor
+For convenience the input report structure contains padding to match up to the 49 bytes the controller originally sends. Non-HID-related data is omitted from sending up the stack though.
+
 ```c
 0x05, 0x01,        // Usage Page (Generic Desktop Ctrls)
 0x09, 0x05,        // Usage (Game Pad)
